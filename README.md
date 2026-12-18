@@ -138,6 +138,10 @@ Build production-style projects, ship more mobile experiences, contribute to ope
 
 <br />
 
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake game" />
+
+<br />
+
 <img src="assets/pixel-footer.svg" width="100%" alt="Animated pixel companion footer" />
 
 <br />
