@@ -75,6 +75,52 @@ A Java desktop expense manager with income, budgets, JDBC, MySQL, and an object-
 
 </div>
 
+## Motion lab
+
+A little visual playground: each accent is a lightweight animated SVG, so the profile stays fast and works inside GitHub’s Markdown renderer.
+
+<table>
+<tr>
+<td><img src="https://capsule-render.vercel.app/api?type=venom&color=0:050816,100:EC4899&height=70&section=header&animation=fadeIn" alt="Pink venom animation"></td>
+<td><img src="https://capsule-render.vercel.app/api?type=shark&color=0:050816,100:06B6D4&height=70&section=header&animation=fadeIn" alt="Cyan shark animation"></td>
+<td><img src="https://capsule-render.vercel.app/api?type=egg&color=0:050816,100:F59E0B&height=70&section=header&animation=fadeIn" alt="Amber egg animation"></td>
+</tr>
+<tr>
+<td><img src="https://capsule-render.vercel.app/api?type=slice&color=0:050816,100:8B5CF6&height=70&section=header&animation=fadeIn" alt="Violet slice animation"></td>
+<td><img src="https://capsule-render.vercel.app/api?type=soft&color=0:050816,100:22C55E&height=70&section=header&animation=fadeIn" alt="Green soft animation"></td>
+<td><img src="https://capsule-render.vercel.app/api?type=blur&color=0:050816,100:3B82F6&height=70&section=header&animation=fadeIn" alt="Blue blur animation"></td>
+</tr>
+<tr>
+<td><img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:050816,100:14B8A6&height=70&section=header&animation=fadeIn" alt="Teal cylinder animation"></td>
+<td><img src="https://capsule-render.vercel.app/api?type=rounded&color=0:050816,100:F43F5E&height=70&section=header&animation=fadeIn" alt="Red rounded animation"></td>
+<td><img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,100:A78BFA&height=70&section=header&animation=fadeIn" alt="Purple wave animation"></td>
+</tr>
+</table>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=1800&pause=500&color=FBBF24&center=true&vCenter=true&width=680&lines=%5B+SYSTEM+ONLINE+%5D;%E2%9C%A8+BUILDING+SOMETHING+BRIGHT;%F0%9F%AA%84+WALPOK+MODE%3A+ACTIVE;%F0%9F%92%A5+IDEAS+INCOMING" alt="Animated status console" />
+
+</div>
+
+## Play the projects
+
+<div align="center">
+
+<a href="https://github.com/abishithgg/TicTacToe"><img src="https://img.shields.io/badge/%E2%96%B6%20PLAY-TicTacToe-2563EB?style=for-the-badge&labelColor=050816" alt="Play TicTacToe"></a>
+<a href="https://github.com/abishithgg/walpok"><img src="https://img.shields.io/badge/%E2%96%B6%20EXPLORE-WALPOK-14B8A6?style=for-the-badge&labelColor=050816" alt="Explore WALPOK"></a>
+<a href="https://github.com/abishithgg/spendwise"><img src="https://img.shields.io/badge/%E2%96%B6%20TRY-SpendWise-7C3AED?style=for-the-badge&labelColor=050816" alt="Try SpendWise"></a>
+
+</div>
+
+> 🎮 **Mini challenge:** pick a project, open an issue with one improvement idea, and turn it into your next level.
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,50:F97316,100:EC4899&height=90&section=header&text=%F0%9F%92%A5%20IDEAS%20%2B%20CODE%20%3D%20MOTION&fontSize=21&fontColor=FFFFFF&animation=fadeIn" alt="Ideas and code animation" />
+
+</div>
+
 ## Current mission
 
 Build production-style projects, ship more mobile experiences, contribute to open source, and keep making my portfolio more useful than flashy.
