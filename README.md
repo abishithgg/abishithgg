@@ -121,6 +121,25 @@ A little visual playground: each accent is a lightweight animated SVG, so the pr
 
 </div>
 
+## Arcade mode
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake arcade" />
+
+<br />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=1500&pause=350&color=22D3EE&center=true&vCenter=true&width=720&lines=%5B+ARCADE+BOOT%5D;%F0%9F%91%BB+GHOSTS+IN+THE+CONTRIBUTION+GRID;%F0%9F%8E%AE+PLAYER+ONE%3A+ABISHITH;%F0%9F%92%A5+COMMIT+COMBO+CHARGED" alt="Arcade boot animation" />
+
+<br />
+
+<a href="https://github.com/abishithgg/TicTacToe"><img src="https://img.shields.io/badge/%F0%9F%8E%AE%20PLAY%20TICTACTOE-OPEN%20GAME-2563EB?style=for-the-badge&labelColor=050816" alt="Open TicTacToe"></a>
+<a href="https://github.com/abishithgg/walpok"><img src="https://img.shields.io/badge/%F0%9F%83%8F%20WALPOK%20QUEST-EXPLORE-14B8A6?style=for-the-badge&labelColor=050816" alt="Explore WALPOK"></a>
+
+</div>
+
+> **Arcade objective:** choose a project, play with it, then open an issue with your best next-level idea.
+
 ## Current mission
 
 Build production-style projects, ship more mobile experiences, contribute to open source, and keep making my portfolio more useful than flashy.
