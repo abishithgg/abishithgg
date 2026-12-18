@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 38" role="img" aria-label="Animated pixel light divider">
+<defs><linearGradient id="g"><stop stop-color="#22D3EE"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#F472B6"/></linearGradient></defs>
+<rect x="0" y="17" width="900" height="3" rx="1.5" fill="#172554"/>
+<rect x="0" y="17" width="180" height="3" rx="1.5" fill="url(#g)"><animate attributeName="x" values="-180;900" dur="4s" repeatCount="indefinite"/></rect>
+<g fill="#67E8F9"><rect x="190" y="9" width="6" height="6"><animate attributeName="y" values="9;5;9" dur="1s" repeatCount="indefinite"/></rect><rect x="700" y="22" width="5" height="5"><animate attributeName="opacity" values=".2;1;.2" dur="1.5s" repeatCount="indefinite"/></rect><rect x="422" y="5" width="4" height="4"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/></rect></g>
+</svg>
