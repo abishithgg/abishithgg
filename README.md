@@ -6,6 +6,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=22&duration=2400&pause=700&color=67E8F9&center=true&vCenter=true&width=760&height=45&lines=Computer+Science+Engineering+Student;Building+mobile+products+with+Capacitor;Java+%7C+Python+%7C+C+%7C+JavaScript;Turning+rough+ideas+into+calm%2C+useful+interfaces" alt="Animated introduction" />
 
+<img src="assets/pixel-night.svg" width="100%" alt="Original animated pixel-art skyline and floating companion" />
+
 <p>
 <a href="https://github.com/abishithgg?tab=followers"><img src="https://img.shields.io/github/followers/abishithgg?label=FOLLOWERS&style=for-the-badge&color=2563EB&labelColor=050816" alt="Followers"></a>
 <a href="https://github.com/abishithgg?tab=repositories"><img src="https://img.shields.io/badge/PROJECTS-EXPLORE-7C3AED?style=for-the-badge&labelColor=050816" alt="Projects"></a>
@@ -19,6 +21,9 @@
 I’m a CSE student who builds practical software with a strong eye for interaction design. I like products that feel obvious to use: fast paths, clear states, and just enough motion to make the interface feel alive.
 
 I’m currently focused on Java, DSA, databases, and mobile-first products with Capacitor, HTML, CSS, and JavaScript.
+
+
+<p align="center"><img src="assets/pixel-divider.svg" width="100%" alt="Animated pixel light divider" /></p>
 
 ## Selected work
 
@@ -121,6 +126,8 @@ A little visual playground: each accent is a lightweight animated SVG, so the pr
 
 </div>
 
+Pixel art style inspired by [Pixel Profile](https://github.com/TheMysteriousGhost/pixel-profile); these original SVG illustrations were created for this profile.
+
 ## Current mission
 
 Build production-style projects, ship more mobile experiences, contribute to open source, and keep making my portfolio more useful than flashy.
@@ -131,7 +138,7 @@ Build production-style projects, ship more mobile experiences, contribute to ope
 
 <br />
 
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="Animated contribution snake" />
+<img src="assets/pixel-footer.svg" width="100%" alt="Animated pixel companion footer" />
 
 <br />
 
